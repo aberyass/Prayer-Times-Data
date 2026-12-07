@@ -1,7 +1,7 @@
 {
     "layout": "SIDE",
     "offsetMode": "WILAYA",
-    "wilayaId": "16",
+    "wilayaId": "100",
     "manual": {
         "f": 0,
         "s": 0,
@@ -11,15 +11,15 @@
         "i": 0
     },
     "applied": {
-        "f": 0,
-        "s": 0,
-        "z": 0,
-        "a": 0,
-        "m": 0,
-        "i": 0
+        "f": 5,
+        "s": 5,
+        "z": 5,
+        "a": 5,
+        "m": 4,
+        "i": 2
     },
     "hijriOffset": 0,
-    "mosqueName": "صلاتك",
+    "mosqueName": "مسجد الإصلاح قوراية",
     "tickerText": "صلوا على النبـي المختـار 🕌 عليـه أفضـل الصـلاة والسـلام 🕯️ مـن الله الملـك الغفـار 📿",
     "hikamsUrl": "https://raw.githubusercontent.com/aberyass/Prayer-Times-Data/refs/heads/main/hikams",
     "flashUrl": "https://raw.githubusercontent.com/aberyass/Prayer-Times-Data/refs/heads/main/flash",
@@ -126,7 +126,7 @@
         "sideRowsHeight": 100,
         "sideRowsWidth": 36,
         "dateScale": 100,
-        "settingsTransparency": 39,
+        "settingsTransparency": 34,
         "dateAlternate": true
     },
     "quran": {
