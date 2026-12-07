@@ -23,6 +23,7 @@
     "tickerText": "صلوا على النبـي المختـار 🕌 عليـه أفضـل الصـلاة والسـلام 🕯️ مـن الله الملـك الغفـار 📿",
     "hikamsUrl": "https://raw.githubusercontent.com/aberyass/Prayer-Times-Data/refs/heads/main/hikams",
     "flashUrl": "https://raw.githubusercontent.com/aberyass/Prayer-Times-Data/refs/heads/main/flash",
+    "settingsUrl": "https://raw.githubusercontent.com/aberyass/Prayer-Times-Data/refs/heads/main/salatuk-settings.json",
     "iqamah": {
         "f": 20,
         "s": 0,
@@ -104,7 +105,7 @@
         "cardAlpha": -1,
         "cardColor": null,
         "showEvents": true,
-        "eventsShowTitle": true,
+        "eventsShowTitle": false,
         "eventsPos": "BELOW",
         "eventsHeight": 24,
         "wisdomFont": "NASKH",
@@ -123,6 +124,8 @@
         "wisdomHighlightColors": {},
         "wisdomAtTop": true,
         "sideRowsHeight": 100,
+        "sideRowsWidth": 36,
+        "dateScale": 100,
         "settingsTransparency": 39,
         "dateAlternate": true
     },
@@ -141,5 +144,30 @@
     "styleRotation": false,
     "rotationIndex": 0,
     "rotationLastDay": "",
-    "events": []
+    "events": [
+        {
+            "id": "17966536223350",
+            "name": "ليلة الإسراء والمعراج",
+            "kind": "RELIGIOUS",
+            "cal": "HIJRI",
+            "year": 0,
+            "month": 7,
+            "day": 27,
+            "hour": 0,
+            "minute": 0,
+            "enabled": true
+        },
+        {
+            "id": "17966536289681",
+            "name": "أول رمضان",
+            "kind": "RELIGIOUS",
+            "cal": "HIJRI",
+            "year": 0,
+            "month": 9,
+            "day": 1,
+            "hour": 0,
+            "minute": 0,
+            "enabled": true
+        }
+    ]
 }
