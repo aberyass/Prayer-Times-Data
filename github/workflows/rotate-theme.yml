@@ -1,0 +1,32 @@
+name: Rotate prayer-screen theme
+
+on:
+  schedule:
+    # كل جمعة 16:00 بتوقيت UTC = 17:00 (5 مساءً) بتوقيت الجزائر
+    - cron: "0 16 * * 5"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  rotate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build salatuk-settings.json from base + this week's theme
+        run: |
+          themes=(blue emerald violet)
+          idx=$(( $(date +%s) / 604800 % ${#themes[@]} ))
+          theme=${themes[$idx]}
+          echo "Theme this week: $theme"
+          jq -s '.[0] * {appearance: .[1]}' base.json "themes/$theme.json" > salatuk-settings.json
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add salatuk-settings.json
+          git diff --cached --quiet || git commit -m "Theme rotation"
+          git push
