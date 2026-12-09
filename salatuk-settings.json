@@ -1,7 +1,7 @@
 {
     "layout": "SIDE",
     "offsetMode": "WILAYA",
-    "wilayaId": "16",
+    "wilayaId": "100",
     "manual": {
         "f": 0,
         "s": 0,
@@ -11,15 +11,15 @@
         "i": 0
     },
     "applied": {
-        "f": 0,
-        "s": 0,
-        "z": 0,
-        "a": 0,
-        "m": 0,
-        "i": 0
+        "f": 5,
+        "s": 5,
+        "z": 5,
+        "a": 5,
+        "m": 4,
+        "i": 2
     },
     "hijriOffset": 0,
-    "mosqueName": "صلاتك",
+    "mosqueName": "مسجد الإصلاح قوراية",
     "tickerText": "",
     "hikamsUrl": "https://raw.githubusercontent.com/aberyass/Prayer-Times-Data/refs/heads/main/hikams",
     "flashUrl": "https://raw.githubusercontent.com/aberyass/Prayer-Times-Data/refs/heads/main/flash",
@@ -36,18 +36,18 @@
     "accountUid": "",
     "accountRefresh": "",
     "iqamah": {
-        "f": 20,
+        "f": 15,
         "s": 0,
-        "z": 15,
-        "a": 15,
-        "m": 5,
-        "i": 15
+        "z": 10,
+        "a": 10,
+        "m": 0,
+        "i": 10
     },
     "notificationsOff": false,
     "adhanEnabled": true,
     "adhanSound": "TAKBIR",
     "adhanVolume": 80,
-    "iqamahSoundEnabled": false,
+    "iqamahSoundEnabled": true,
     "iqamahSound": "TAKBIR",
     "iqamahVolume": 100,
     "preAdhanEnabled": true,
@@ -63,17 +63,17 @@
         "ISHA"
     ],
     "duaEnabled": true,
-    "duaDuration": 20,
-    "duaDelay": 60,
+    "duaDuration": 55,
+    "duaDelay": 35,
     "blackoutEnabled": true,
     "blackoutMode": "DURATION",
-    "blackoutMinutes": 10,
-    "blackoutBeforeNext": 10,
+    "blackoutMinutes": 60,
+    "blackoutBeforeNext": 18,
     "blackoutStyle": "BLACK",
     "blackoutContent": "BLACK",
     "blackoutShowClock": true,
-    "blackoutShowSeconds": true,
-    "blackoutClockColor": 4284452776,
+    "blackoutShowSeconds": false,
+    "blackoutClockColor": 4281908728,
     "blackoutImageVersion": 0,
     "blackoutImageDim": 40,
     "autoRefreshEnabled": true,
@@ -94,7 +94,7 @@
         "tickerColor": 4288665800,
         "wisdomColor": 4291419627,
         "clockScale": 140,
-        "timesScale": 120,
+        "timesScale": 110,
         "timesDigitsScale": 115,
         "clockHeight": 26,
         "showTicker": true,
@@ -120,7 +120,7 @@
         "cardAlpha": -1,
         "cardColor": 4279182078,
         "showEvents": true,
-        "eventsShowTitle": true,
+        "eventsShowTitle": false,
         "eventsPos": "BELOW",
         "eventsHeight": 24,
         "wisdomFont": "NASKH",
@@ -139,9 +139,9 @@
         "wisdomHighlightColors": {},
         "wisdomAtTop": false,
         "sideRowsHeight": 100,
-        "sideRowsWidth": 46,
+        "sideRowsWidth": 44,
         "dateScale": 110,
-        "settingsTransparency": 0,
+        "settingsTransparency": 40,
         "dateAlternate": true
     },
     "quran": {
@@ -161,5 +161,18 @@
     "styleRotation": false,
     "rotationIndex": 0,
     "rotationLastDay": "",
-    "events": []
+    "events": [
+        {
+            "id": "17968493835520",
+            "name": "ليلة الإسراء والمعراج",
+            "kind": "RELIGIOUS",
+            "cal": "HIJRI",
+            "year": 0,
+            "month": 7,
+            "day": 27,
+            "hour": 0,
+            "minute": 0,
+            "enabled": true
+        }
+    ]
 }
