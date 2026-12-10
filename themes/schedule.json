@@ -4,6 +4,9 @@
     { "theme": "emerald", "hijriMonth": 9 },
     { "theme": "violet", "days": ["fri"], "start": "10:00", "end": "14:00" },
     { "theme": "emerald", "from": "12-20", "to": "01-05" },
-    { "theme": "blue", "start": "19:00", "end": "05:00" }
+    { "theme": "Sakina", "start": "19:00", "end": "23:00" },
+    { "theme": "blue", "start": "23:00", "end": "05:00" },
+    { "theme": "NewTheme1", "from": "2000-01-01", "to": "2000-01-02" },
+    { "theme": "NewTheme2", "from": "2000-01-01", "to": "2000-01-02" }
   ]
 }
