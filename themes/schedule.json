@@ -1,0 +1,9 @@
+{
+  "default": "blue",
+  "rules": [
+    { "theme": "emerald", "hijriMonth": 9 },
+    { "theme": "violet", "days": ["fri"], "start": "10:00", "end": "14:00" },
+    { "theme": "emerald", "from": "12-20", "to": "01-05" },
+    { "theme": "blue", "start": "19:00", "end": "05:00" }
+  ]
+}
